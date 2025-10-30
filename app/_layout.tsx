@@ -1,5 +1,14 @@
 import { Drawer } from 'expo-router/drawer';
 
 export default function Layout() {
-  return <Drawer />;
+  return (
+    <Drawer
+      screenOptions={{
+        headerTransparent: true,
+        headerTitle: '',
+       
+      }}
+    />
+  );
 }
+
